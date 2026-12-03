@@ -2,7 +2,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>GameZone</title>
+    <title>GameZoneNivam</title>
     <style>
         body { background:#111; color:white; font-family:Arial; text-align:center; }
         h1 { color:#00ff99; }
