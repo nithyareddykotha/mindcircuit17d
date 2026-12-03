@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GameZone</title>
+    <style>
+        body { background:#111; color:white; font-family:Arial; text-align:center; }
+        h1 { color:#00ff99; }
+        .game { background:#222; padding:20px; margin:15px; border-radius:12px; }
+        button { background:#00ff99; padding:10px 25px; border:0; cursor:pointer; }
+    </style>
+</head>
+<body>
+    <h1>🎮 GAME ZONE</h1>
+    <h3>Welcome to the Gaming World!</h3>
+    <div class="game">
+        <h2>🔥 Free Fire</h2>
+        <p>Battle and survive to become the champion!</p>
+        <button onclick="alert('Starting Free Fire!')">PLAY NOW</button>
+    </div>
+    <div class="game">
+        <h2>🏎️ Racing Game</h2>
+        <p>Drive fast and win the race!</p>
+        <button onclick="alert('Starting Racing Game!')">PLAY NOW</button>
+    </div>
+    <div class="game">
+        <h2>⚽ Football Game</h2>
+        <p>Score goals and become a football star!</p>
+        <button onclick="alert('Starting Football Game!')">PLAY NOW</button>
+    </div>
+    <footer>© 2026 GameZone | All Rights Reserved</footer>
+</body>
+</html>
